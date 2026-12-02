@@ -1,0 +1,6 @@
+id=hyperos_old_cc_toggle_darkozof
+name=HyperOS Old MIUI Control Center Toggle
+version=v1.0
+versionCode=100
+author=Darkozof
+description=Instantly toggle between the classic MIUI Notification Shade and the new HyperOS Control Center via the Action button. Persists your last choice across reboots without modifying system files.
