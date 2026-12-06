@@ -25,7 +25,7 @@ A lightweight, systemless root module by **Darkozof** that lets you instantly to
 
 1. Open your root manager (**KernelSU / APatch / Magisk**) → **Modules**.
 2. Find **HyperOS Old MIUI Control Center Toggle**.
-3. Tap the **Action** (`▶`) button:
+3. Tap the **Action** button:
    - Switches **New HyperOS Control Center → Classic MIUI Shade** (or vice versa) and restarts SystemUI automatically.
 4. Your last selection is saved and automatically restored on every reboot.
 
